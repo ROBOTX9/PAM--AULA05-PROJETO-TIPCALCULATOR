@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TipCalculator.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="5">
+
+            <HorizontalStackLayout>
+                <Label
+                   Text="Valor da Refeição"/>
+                <Entry
+                   x:Name="RefeicaoEntry"
+                   Placeholder="Digite aqui o valor da refeição"
+                   Keyboard="Numeric"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <Label
+                    Text="Porcentagem da Gorjeta"/>
+                <Entry
+                    x:Name="PorcentagemEntry"
+                    Placeholder="Porcentagem da Gorjeta"
+                    Keyboard="Numeric"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <Label
+                   Text="Valor da Gorjeta"/>
+                <Entry
+                   x:Name="GorjetaEntry"
+                   Placeholder="Valor da Gorjeta"
+                   Keyboard="Numeric"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <Label
+                   Text="valor total"/>
+                <Entry
+                   x:Name="TotalEntry"
+                   Placeholder="Total da Gorjeta"
+                   Keyboard="Numeric"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <Label
+                   Text="Quantidade de Pessoas"/>
+                <Entry
+                   x:Name="QuantidadeEntry"
+                   Placeholder="Quantidade de Pessoas"
+                   Keyboard="Numeric"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <Label
+                   Text="Valor de Pessoas"/>
+                <Entry
+                   x:Name="ValorEntry"
+                   Placeholder="Valor por Pessoas"
+                   Keyboard="Numeric"/>
+            </HorizontalStackLayout>
+
+                <Button
+                   x:Name="CalculatorButton"
+                   Text="Calcular" 
+                   SemanticProperties.Hint="Calcular o Valor"
+                  Clicked="Calculator_Clicked"
+                   HorizontalOptions="Fill"/>
+
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
